@@ -291,14 +291,24 @@ input[type=range]{height:26px}
 dialog:not([open]){display:none}dialog[open]{position:fixed;inset:0;margin:auto;z-index:1001;max-height:90vh}
  @supports not (height:1svh){:root{--nav:64px;--head:10px;--foot:12px;--bottom:12px} #player{width:min(92vw,46vh)}}
  @supports not (inset:0){main,#stage,.scene,.layer,#film,#forest,#tree,#shade,article{top:0;bottom:0;left:0;right:0}nav{top:10px;left:0;right:0}}
- </style></head>
+
+.byline{display:flex;align-items:center;gap:15px;margin-right:auto;white-space:nowrap}
+.student-credit{display:inline-block;letter-spacing:.025em;font:500 15px/1.22 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;border-left:1px solid currentColor;padding-left:15px;word-spacing:3px;font-variant-numeric:tabular-nums}
+@media(max-width:620px){
+ .byline{flex-direction:column;align-items:flex-start;gap:3px}
+ .student-credit{font-size:13px;line-height:16px;border:0;padding-left:0;word-spacing:1px}
+}
+.student-credit{color:#ffedcf;text-shadow:0 1px 6px #000,0 1px 2px #23150f}
+@media(max-width:620px){nav{gap:9px;padding-left:5.6%;padding-right:5.6%}#brand{padding:0;line-height:22px;font-size:18px}#sound,#replay{width:35px}#jump{padding:0 14px}#replay{margin-right:-4px}}
+@media(max-width:355px){nav{gap:5px}#sound,#replay{width:32px}#jump{padding:0 10px;font-size:13px}.student-credit{font-size:12px}}
+</style></head>
 <body>
 <div id="road" aria-hidden="true"></div>
 <main id="stage">
 <div id="film"><video id="movie" muted playsinline webkit-playsinline x5-playsinline="true" preload="auto" poster="./growth-72349d9429.jpeg" src="./growth-728feacadc.mp4" aria-label="一颗发光的种子从掌心生根发芽，长成一棵金色大树"></video></div>
 <img id="tree" src="./growth-baf3e59a2d.jpeg" alt=""><img id="forest" alt="">
 <div id="shade"></div>
-<nav><button id="brand" aria-label="回到开头">复利</button>
+<nav><div class="byline"><button id="brand" aria-label="回到开头">复利</button><span class="student-credit">2401122209 韩博林</span></div>
 <button id="replay" aria-label="重播短片" hidden><svg viewBox="0 0 24 24"><path d="M4 10a8.2 8.2 0 1 1 1.5 7M4 4v6h6"/></svg></button>
 <button id="sound" aria-label="开启原声"><svg viewBox="0 0 24 24"><path d="M3 9h4l6-6v18l-6-6H3z"/><path id="wave" d="m17 10 5 5m0-5-5 5"/></svg></button>
 <button id="jump">算一算</button></nav>

@@ -320,7 +320,16 @@ h3{font-size:clamp(13px,3.1vh,17px);margin:0}
 dialog:not([open]){display:none}dialog[open]{position:fixed;inset:0;margin:auto;z-index:1001;max-height:90vh}
  @supports not (height:1svh){:root{--nav:64px;--head:10px;--foot:12px;--bottom:12px} #player{width:min(92vw,46vh)}}
  @supports not (inset:0){main,#stage,.scene,.layer,#film,#forest,#tree,#shade,article{top:0;bottom:0;left:0;right:0}nav{top:10px;left:0;right:0}}
- </style></head>
+
+.byline{display:flex;align-items:center;gap:15px;margin-right:auto;white-space:nowrap}
+.student-credit{display:inline-block;letter-spacing:.025em;font:500 15px/1.22 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;border-left:1px solid currentColor;padding-left:15px;word-spacing:3px;font-variant-numeric:tabular-nums}
+@media(max-width:620px){
+ .byline{flex-direction:column;align-items:flex-start;gap:3px}
+ .student-credit{font-size:13px;line-height:16px;border:0;padding-left:0;word-spacing:1px}
+}
+.student-credit{color:#784326}
+@media(max-width:620px){#home{height:23px;line-height:23px;font-size:17px}.byline{gap:2px}.student-credit{font-size:13px}}
+</style></head>
 <body>
 <svg class="defs" aria-hidden="true"><defs>
 <symbol id="spark" viewBox="0 0 26 28"><path d="M13 0C15 10 16 12 26 14C16 15 15 18 13 28C11 18 10 15 0 14C10 12 11 10 13 0Z"/></symbol>
@@ -328,7 +337,7 @@ dialog:not([open]){display:none}dialog[open]{position:fixed;inset:0;margin:auto;
 </defs></svg>
 <div id="scroll" aria-hidden="true"></div>
 <main>
-<nav><button id="home" aria-label="冬日科学手记，回到封面"><svg class="star"><use href="#spark"/></svg>冬日科学手记</button>
+<nav><div class="byline"><button id="home" aria-label="冬日科学手记，回到封面"><svg class="star"><use href="#spark"/></svg>冬日科学手记</button><span class="student-credit">2401122214 黎经润</span></div>
 <button id="sound" aria-label="关闭短片原声" aria-pressed="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M3 9h4l5-5v16l-5-5H3z"/><path id="wave" d="M16 8q4 4 0 8M19 5q7 7 0 14"/></svg></button></nav>
 <article id="cover" class="current">
 <div class="copy"><h1 class="mark" data-at="0">冬天，为什么<br>总被<em>静电</em>打到？</h1></div>
