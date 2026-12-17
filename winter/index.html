@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta name="format-detection" content="telephone=no">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff1df"><link rel="icon" href="data:,">
+<title>冬天，为什么总被静电打到？ · 冬日科学手记</title>
+<style>@supports not (height: 1svh){
+*{box-sizing:border-box}
+:root{--ink:#502813;--orange:#e6680a;--sand:#fff1df;--serif:"Songti SC","STSong","Noto Serif SC","Noto Serif CJK SC",SimSun,serif;--foot:max(10px,env(safe-area-inset-bottom));--head:max(10px,env(safe-area-inset-top));color:var(--ink);background:var(--sand);scrollbar-width:none}
+html::-webkit-scrollbar{display:none}
+body,h1,h2,h3,p,ol,figure{margin:0}
+body{font:17px/1.65 var(--serif);-webkit-font-smoothing:antialiased}
+button,a{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button{border:0;background:none;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:.55em;font-weight:700}
+button:focus-visible,a:focus-visible{outline:3px solid #5386a4;outline-offset:4px}
+svg{width:1.25em;height:1.25em;stroke:currentColor;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8;flex:none}
+svg.defs{position:absolute;width:0;height:0}
+[hidden]{display:none!important}
+#scroll{height:560vh;height:560vh}
+main{position:fixed;inset:0;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 10% 3%,#ffdfac80,transparent 47%),radial-gradient(ellipse at 94% 97%,#ffe4c3,transparent 42%),var(--sand)}
+main:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.105;background:url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' width='160' height='160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23n)' d='M0 0h160v160H0z' opacity='.95'/%3E%3C/svg%3E");mix-blend-mode:multiply;z-index:4}
+nav{position:absolute;top:var(--head);width:min(100%,1210px);left:50%;transform:translateX(-50%);padding:0 5%;display:flex;align-items:center;justify-content:space-between;z-index:5}
+#home{gap:.38em;font-size:clamp(17px,4.55vw,22px);letter-spacing:.06em;height:42px}
+.star{color:#f78a12;stroke:none;fill:currentColor}
+#sound{background:#fff4dfad;border:1.4px solid #81431c;color:#753814;border-radius:50%;width:36px;height:36px}
+#sound svg{width:21px;height:21px}
+article{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .57s ease,visibility 0s .58s}
+article.current{visibility:visible;opacity:1;transition:opacity .82s ease .26s,visibility 0s}
+article.current [data-at]{animation:show 1.16s var(--delay,0s) cubic-bezier(.35,.05,.25,1) both}
+article.seen [data-at]{animation-duration:.65s;animation-delay:calc(var(--delay) * .32)}
+@keyframes show{0%{opacity:0;filter:blur(4px)}100%{opacity:1;filter:none}}
+h1,h2,h3{font-weight:800;letter-spacing:.008em;line-height:1.29}
+h1,h2{font-size:clamp(28px,min(10.05vw,5.2vh),51px)}
+h1{font-size:min(11.1vw,5.65vh,58px);text-align:center}
+em{font-style:normal;color:var(--orange)}
+.mark{width:fit-content;position:relative}
+.mark:after{content:"";position:absolute;bottom:-.36em;left:14%;width:72%;height:.35em;background:center/100% 100% no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 221 16' preserveAspectRatio='none'%3E%3Cpath fill='%23f88c21' d='M1 13Q46 -3 96 5T179 6Q212 1 220 5Q211 4 186 8Q145 17 99 9Q49 2 5 16Z'/%3E%3C/svg%3E")}
+.picture{position:relative;flex:none;width:100%;overflow:hidden;mask-image:linear-gradient(transparent,black 10%,black 89%,transparent)}
+.picture img{width:100%;height:100%;display:block;object-fit:cover;user-select:none;pointer-events:none;-webkit-user-drag:none}
+#cover{justify-content:space-evenly;padding:calc(var(--head) + 45px) 0 calc(var(--foot) + 44px)}
+#cover h1{z-index:2;margin:0 auto}
+#cover .picture{height:min(60vh,135vw);margin:1.8vh 0 -2.9vh}
+#cover img{object-position:46% 48%}
+#cover .copy{z-index:1}
+.cta{min-height:48px;padding:.48em 1.52em;background:linear-gradient(#fff9ed,#ffebc6);font-size:clamp(18px,4.6vw,23px);line-height:1.56;border:1.6px solid #a54c14;border-radius:44px;box-shadow:inset 0 0 0 3px #fff7eb,0 3px #efa142,0 7px 16px #92502221;transition:transform .24s}
+.cta svg{width:1em;height:1em}#play{font-size:clamp(18px,5vw,23px)}#assist svg{color:var(--orange);width:1.34em;height:1.34em}
+.cta:active{transform:translateY(2px)}
+@media(hover:hover){.cta:hover{transform:translateY(-2px)}}
+#play{z-index:2}
+#forward{position:absolute;left:calc(50% - 26px);bottom:var(--foot);width:52px;height:39px;z-index:6}
+#forward svg{width:28px;height:28px;animation:hint 3s ease-in-out infinite}
+@keyframes hint{50%{opacity:.38}}
+#why,#calm,#lab{padding:calc(var(--head) + 42px) 0 calc(var(--foot) + 42px)}
+#why .copy,#calm .copy{width:100%}
+#why h2{margin:0 9%;z-index:1}
+#why .picture{height:min(29vh,65vw);margin-top:1.1vh;mask-image:linear-gradient(transparent,black 18%,black 79%,transparent)}
+#why img{object-position:50% 49%}
+ol{list-style:none;padding:0;width:84%;margin:auto}
+li{display:flex;align-items:baseline;gap:4%;padding:1.6vh 0}
+li+li{border-top:1px solid #df98514d}
+li i{color:#d7600c;font:italic 600 clamp(23px,6.6vw,36px)/1.2 Georgia,serif;letter-spacing:-.03em;min-width:1.4em}
+h3{font-size:clamp(18px,min(5.2vw,2.6vh),25px);margin-bottom:.22em}
+li p,.result p{font:clamp(14px,min(4vw,1.95vh),19px)/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:#644634}
+#lab{text-align:center}
+#lab .copy{width:100%;position:relative;z-index:1}
+#lab h2,#calm h2{text-align:center;margin:auto}
+#prompt{margin-top:3.2vh;font-size:clamp(15px,4.3vw,20px);font-weight:700}
+.track{height:8px;background:#e6c7a6;border-radius:10px;width:min(54%,270px);overflow:hidden;margin:1.2vh auto .6vh}
+#fill{height:100%;width:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,#ffb556,#fb7d0c);border-radius:10px;transition:transform .14s}
+#experiment{position:relative;display:grid;place-items:center;width:min(100%,49vh);flex:none;aspect-ratio:1;user-select:none}
+#experiment .picture{position:absolute;inset:0;mask-image:linear-gradient(transparent,black 8%,black 91%,transparent)}
+#balloon{position:absolute;width:53%;height:54%;left:29%;top:2%;border-radius:50%;touch-action:none;cursor:grab;z-index:2}
+#balloon svg{color:white;width:31%;height:auto;filter:drop-shadow(0 1px 2px #9d441d60);animation:rub 2.8s infinite ease-in-out}
+#balloon:active{cursor:grabbing}
+#paper{position:absolute;inset:0;pointer-events:none}
+.scrap{position:absolute;background:#fffefa;box-shadow:0 2px 2px #75452259;transition:top 1.05s cubic-bezier(.53,0,.4,1),left 1.2s ease,rotate 1.12s ease}
+.scrap:nth-child(3n){background:#d7e8fa}.scrap:nth-child(4n){background:#ffe9b8}
+@keyframes rub{0%,100%{transform:translateX(23%)}50%{transform:translateX(-24%)}}
+#assist{font-size:clamp(16px,4vw,19px);min-height:42px;padding:.36em 1.42em}
+.labcopy{width:86%;margin:0 auto;position:relative}
+.result{text-align:left;margin:2.5vh auto 0;min-height:11vh}
+.result h3{display:flex;gap:.38em;align-items:center}
+.result p{margin-top:.65em}
+#calm .picture{height:min(32vh,74vw);margin:1.9vh 0 0}
+#calm .picture img{object-position:50% 64%}
+#calm li{align-items:center;padding:1.35vh 0}
+#calm li svg{width:45px;height:45px;padding:8px;color:#547e9f;background:#dfe9ee;border-radius:45% 55% 46% 54%;stroke-width:1.6}
+#calm li:nth-child(2) svg{color:#d36b13;background:#ffe0a9}
+.links{display:flex;justify-content:space-evenly;align-items:center;border-top:1px solid #d68f485e;margin:2vh auto 0;width:84%;padding-top:1.45vh}
+.links button{font-size:clamp(15px,4vw,18px);min-height:40px}
+.links svg{color:#d66911}
+#calm{padding-bottom:var(--foot)}
+dialog{border:0;border-radius:22px;color:var(--ink);background:var(--sand);padding:26px;width:min(88vw,450px);max-height:91vh}
+dialog::backdrop{background:#301c12aa;backdrop-filter:blur(9px)}
+dialog h3{margin:.35em 0 1em}
+dialog p,dialog a{font:16px/1.7 -apple-system,"PingFang SC",sans-serif}
+dialog a{display:block;text-underline-offset:4px;margin:1em 0;color:#99420d}
+#credits button{display:flex;margin:18px auto 0}
+#player{padding:0;width:min(92vw,46vh);overflow:visible;max-height:none;background:none}
+#player video{display:block;width:100%;aspect-ratio:9/16;background:#1e1b1a;border-radius:17px}
+#player .close{position:absolute;top:-43px;right:0;height:37px;width:37px;border-radius:50%;background:#fff5e7}
+dialog[open]{animation:appear .45s ease both}
+@keyframes appear{from{opacity:0}to{opacity:1}}
+@media(max-width:949px) and (min-aspect-ratio:3/5) and (orientation:portrait){
+.picture img{object-position:50% 42%}
+#cover .picture{height:56vh}
+#cover img{object-position:50% 31%}
+#cover .picture,#experiment{mask-image:linear-gradient(90deg,transparent,black 12%,black 88%,transparent);max-width:67vh}
+#cover .picture img{mask-image:linear-gradient(transparent,black 9%,black 90%,transparent)}
+}
+@media(max-height:700px) and (orientation:portrait){
+#cover .picture{height:52vh;margin-bottom:-2vh}
+#why .picture{height:23vh}
+h1{font-size:min(10.6vw,5.45vh)}
+#why h2,#calm h2{font-size:4.7vh} #why li{padding:.85vh 0} #why li i{font-size:20px}
+li,#calm li{padding:1vh 0}
+li p,.result p{font-size:13px;line-height:1.48}.result{min-height:88px}#experiment{mask-image:linear-gradient(90deg,transparent,black 8%,black 92%,transparent)}
+h3{font-size:16px}
+#experiment{width:min(99%,41vh)}
+#lab h2{font-size:4.5vh}
+#prompt{margin-top:2vh}
+#calm .picture{height:25vh}
+.links{margin-top:1vh;padding-top:.4vh}
+}
+@media(min-width:950px),(orientation:landscape){
+nav{padding:0 3%;top:3vh}
+article{width:min(90vw,1180px);margin:auto;display:grid;gap:0 4%;grid-template-columns:45% 51%;grid-template-rows:auto auto;align-content:center;justify-items:center}
+#cover,#why,#calm,#lab{padding:8vh 0 7vh}
+#cover .picture,#why .picture,#calm .picture,#experiment{grid-area:1/2/3/3;width:min(100%,75vh);height:auto;aspect-ratio:1;margin:0;mask-image:radial-gradient(ellipse closest-side,black 74%,transparent 120%)}
+article .picture img,#cover .picture img{object-position:center}
+#cover .copy,#why .copy,#calm .copy,#lab .copy{align-self:end;justify-self:center;width:100%}
+#cover h1{font-size:min(4.98vw,7.75vh,67px);text-align:left;margin:0}
+#play{align-self:start;justify-self:start;margin-top:8vh}
+h2,#lab h2,#calm h2,#why h2{font-size:min(4.15vw,6.2vh,54px);margin:0;text-align:left}
+ol,.links{width:100%}
+li,#calm li{padding:1.8vh 0}
+#why ol,#calm .end{width:100%;align-self:start;margin-top:4vh}
+#calm .picture,#why .picture{mask-image:radial-gradient(ellipse closest-side,black 67%,transparent 117%)}
+#lab{text-align:left}
+#experiment{mask-image:none}
+#experiment .picture{mask-image:radial-gradient(ellipse closest-side,black 80%,transparent 119%)}
+#prompt{margin-top:5vh}
+.track{margin:2vh 0 4vh;width:80%}
+.labcopy{margin:0;width:100%;align-self:start}
+.result{margin-top:5vh}
+#calm .links{justify-content:flex-start;gap:2em}
+}
+@media(orientation:landscape) and (max-height:650px){
+nav{top:1vh}
+#home{font-size:15px}
+li p,.result p{font-size:clamp(11px,2.84vh,15px);line-height:1.35}
+li,#calm li{padding:.7vh 0}
+h3{font-size:clamp(13px,3.1vh,17px);margin:0}
+#calm li svg{width:30px;height:30px;padding:4px}
+#why ol,#calm .end,.links,#prompt,.result{margin-top:2.4vh}
+#why h2,#calm h2{font-size:5.1vh}
+#why h2 br,#calm h2 br{display:none}
+.links{padding:0}.links button{font-size:13px;min-height:30px}
+#forward{bottom:0}
+#assist{min-height:32px;font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+}
+
+*{box-sizing:border-box}
+:root{--ink:#502813;--orange:#e6680a;--sand:#fff1df;--serif:"Songti SC","STSong","Noto Serif SC","Noto Serif CJK SC",SimSun,serif;--foot:max(10px,env(safe-area-inset-bottom));--head:max(10px,env(safe-area-inset-top));color:var(--ink);background:var(--sand);scrollbar-width:none}
+html::-webkit-scrollbar{display:none}
+body,h1,h2,h3,p,ol,figure{margin:0}
+body{font:17px/1.65 var(--serif);-webkit-font-smoothing:antialiased}
+button,a{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button{border:0;background:none;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:.55em;font-weight:700}
+button:focus-visible,a:focus-visible{outline:3px solid #5386a4;outline-offset:4px}
+svg{width:1.25em;height:1.25em;stroke:currentColor;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8;flex:none}
+svg.defs{position:absolute;width:0;height:0}
+[hidden]{display:none!important}
+#scroll{height:560vh;height:560svh}
+main{position:fixed;inset:0;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 10% 3%,#ffdfac80,transparent 47%),radial-gradient(ellipse at 94% 97%,#ffe4c3,transparent 42%),var(--sand)}
+main:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.105;background:url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' width='160' height='160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23n)' d='M0 0h160v160H0z' opacity='.95'/%3E%3C/svg%3E");mix-blend-mode:multiply;z-index:4}
+nav{position:absolute;top:var(--head);width:min(100%,1210px);left:50%;transform:translateX(-50%);padding:0 5%;display:flex;align-items:center;justify-content:space-between;z-index:5}
+#home{gap:.38em;font-size:clamp(17px,4.55vw,22px);letter-spacing:.06em;height:42px}
+.star{color:#f78a12;stroke:none;fill:currentColor}
+#sound{background:#fff4dfad;border:1.4px solid #81431c;color:#753814;border-radius:50%;width:36px;height:36px}
+#sound svg{width:21px;height:21px}
+article{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .57s ease,visibility 0s .58s}
+article.current{visibility:visible;opacity:1;transition:opacity .82s ease .26s,visibility 0s}
+article.current [data-at]{animation:show 1.16s var(--delay,0s) cubic-bezier(.35,.05,.25,1) both}
+article.seen [data-at]{animation-duration:.65s;animation-delay:calc(var(--delay) * .32)}
+@keyframes show{0%{opacity:0;filter:blur(4px)}100%{opacity:1;filter:none}}
+h1,h2,h3{font-weight:800;letter-spacing:.008em;line-height:1.29}
+h1,h2{font-size:clamp(28px,min(10.05vw,5.2svh),51px)}
+h1{font-size:min(11.1vw,5.65svh,58px);text-align:center}
+em{font-style:normal;color:var(--orange)}
+.mark{width:fit-content;position:relative}
+.mark:after{content:"";position:absolute;bottom:-.36em;left:14%;width:72%;height:.35em;background:center/100% 100% no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 221 16' preserveAspectRatio='none'%3E%3Cpath fill='%23f88c21' d='M1 13Q46 -3 96 5T179 6Q212 1 220 5Q211 4 186 8Q145 17 99 9Q49 2 5 16Z'/%3E%3C/svg%3E")}
+.picture{position:relative;flex:none;width:100%;overflow:hidden;mask-image:linear-gradient(transparent,black 10%,black 89%,transparent)}
+.picture img{width:100%;height:100%;display:block;object-fit:cover;user-select:none;pointer-events:none;-webkit-user-drag:none}
+#cover{justify-content:space-evenly;padding:calc(var(--head) + 45px) 0 calc(var(--foot) + 44px)}
+#cover h1{z-index:2;margin:0 auto}
+#cover .picture{height:min(60svh,135vw);margin:1.8svh 0 -2.9svh}
+#cover img{object-position:46% 48%}
+#cover .copy{z-index:1}
+.cta{min-height:48px;padding:.48em 1.52em;background:linear-gradient(#fff9ed,#ffebc6);font-size:clamp(18px,4.6vw,23px);line-height:1.56;border:1.6px solid #a54c14;border-radius:44px;box-shadow:inset 0 0 0 3px #fff7eb,0 3px #efa142,0 7px 16px #92502221;transition:transform .24s}
+.cta svg{width:1em;height:1em}#play{font-size:clamp(18px,5vw,23px)}#assist svg{color:var(--orange);width:1.34em;height:1.34em}
+.cta:active{transform:translateY(2px)}
+@media(hover:hover){.cta:hover{transform:translateY(-2px)}}
+#play{z-index:2}
+#forward{position:absolute;left:calc(50% - 26px);bottom:var(--foot);width:52px;height:39px;z-index:6}
+#forward svg{width:28px;height:28px;animation:hint 3s ease-in-out infinite}
+@keyframes hint{50%{opacity:.38}}
+#why,#calm,#lab{padding:calc(var(--head) + 42px) 0 calc(var(--foot) + 42px)}
+#why .copy,#calm .copy{width:100%}
+#why h2{margin:0 9%;z-index:1}
+#why .picture{height:min(29svh,65vw);margin-top:1.1svh;mask-image:linear-gradient(transparent,black 18%,black 79%,transparent)}
+#why img{object-position:50% 49%}
+ol{list-style:none;padding:0;width:84%;margin:auto}
+li{display:flex;align-items:baseline;gap:4%;padding:1.6svh 0}
+li+li{border-top:1px solid #df98514d}
+li i{color:#d7600c;font:italic 600 clamp(23px,6.6vw,36px)/1.2 Georgia,serif;letter-spacing:-.03em;min-width:1.4em}
+h3{font-size:clamp(18px,min(5.2vw,2.6svh),25px);margin-bottom:.22em}
+li p,.result p{font:clamp(14px,min(4vw,1.95svh),19px)/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:#644634}
+#lab{text-align:center}
+#lab .copy{width:100%;position:relative;z-index:1}
+#lab h2,#calm h2{text-align:center;margin:auto}
+#prompt{margin-top:3.2svh;font-size:clamp(15px,4.3vw,20px);font-weight:700}
+.track{height:8px;background:#e6c7a6;border-radius:10px;width:min(54%,270px);overflow:hidden;margin:1.2svh auto .6svh}
+#fill{height:100%;width:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,#ffb556,#fb7d0c);border-radius:10px;transition:transform .14s}
+#experiment{position:relative;display:grid;place-items:center;width:min(100%,49svh);flex:none;aspect-ratio:1;user-select:none}
+#experiment .picture{position:absolute;inset:0;mask-image:linear-gradient(transparent,black 8%,black 91%,transparent)}
+#balloon{position:absolute;width:53%;height:54%;left:29%;top:2%;border-radius:50%;touch-action:none;cursor:grab;z-index:2}
+#balloon svg{color:white;width:31%;height:auto;filter:drop-shadow(0 1px 2px #9d441d60);animation:rub 2.8s infinite ease-in-out}
+#balloon:active{cursor:grabbing}
+#paper{position:absolute;inset:0;pointer-events:none}
+.scrap{position:absolute;background:#fffefa;box-shadow:0 2px 2px #75452259;transition:top 1.05s cubic-bezier(.53,0,.4,1),left 1.2s ease,rotate 1.12s ease}
+.scrap:nth-child(3n){background:#d7e8fa}.scrap:nth-child(4n){background:#ffe9b8}
+@keyframes rub{0%,100%{transform:translateX(23%)}50%{transform:translateX(-24%)}}
+#assist{font-size:clamp(16px,4vw,19px);min-height:42px;padding:.36em 1.42em}
+.labcopy{width:86%;margin:0 auto;position:relative}
+.result{text-align:left;margin:2.5svh auto 0;min-height:11svh}
+.result h3{display:flex;gap:.38em;align-items:center}
+.result p{margin-top:.65em}
+#calm .picture{height:min(32svh,74vw);margin:1.9svh 0 0}
+#calm .picture img{object-position:50% 64%}
+#calm li{align-items:center;padding:1.35svh 0}
+#calm li svg{width:45px;height:45px;padding:8px;color:#547e9f;background:#dfe9ee;border-radius:45% 55% 46% 54%;stroke-width:1.6}
+#calm li:nth-child(2) svg{color:#d36b13;background:#ffe0a9}
+.links{display:flex;justify-content:space-evenly;align-items:center;border-top:1px solid #d68f485e;margin:2svh auto 0;width:84%;padding-top:1.45svh}
+.links button{font-size:clamp(15px,4vw,18px);min-height:40px}
+.links svg{color:#d66911}
+#calm{padding-bottom:var(--foot)}
+dialog{border:0;border-radius:22px;color:var(--ink);background:var(--sand);padding:26px;width:min(88vw,450px);max-height:91dvh}
+dialog::backdrop{background:#301c12aa;backdrop-filter:blur(9px)}
+dialog h3{margin:.35em 0 1em}
+dialog p,dialog a{font:16px/1.7 -apple-system,"PingFang SC",sans-serif}
+dialog a{display:block;text-underline-offset:4px;margin:1em 0;color:#99420d}
+#credits button{display:flex;margin:18px auto 0}
+#player{padding:0;width:min(92vw,46dvh);overflow:visible;max-height:none;background:none}
+#player video{display:block;width:100%;aspect-ratio:9/16;background:#1e1b1a;border-radius:17px}
+#player .close{position:absolute;top:-43px;right:0;height:37px;width:37px;border-radius:50%;background:#fff5e7}
+dialog[open]{animation:appear .45s ease both}
+@keyframes appear{from{opacity:0}to{opacity:1}}
+@media(max-width:949px) and (min-aspect-ratio:3/5) and (orientation:portrait){
+.picture img{object-position:50% 42%}
+#cover .picture{height:56svh}
+#cover img{object-position:50% 31%}
+#cover .picture,#experiment{mask-image:linear-gradient(90deg,transparent,black 12%,black 88%,transparent);max-width:67svh}
+#cover .picture img{mask-image:linear-gradient(transparent,black 9%,black 90%,transparent)}
+}
+@media(max-height:700px) and (orientation:portrait){
+#cover .picture{height:52svh;margin-bottom:-2svh}
+#why .picture{height:23svh}
+h1{font-size:min(10.6vw,5.45svh)}
+#why h2,#calm h2{font-size:4.7svh} #why li{padding:.85svh 0} #why li i{font-size:20px}
+li,#calm li{padding:1svh 0}
+li p,.result p{font-size:13px;line-height:1.48}.result{min-height:88px}#experiment{mask-image:linear-gradient(90deg,transparent,black 8%,black 92%,transparent)}
+h3{font-size:16px}
+#experiment{width:min(99%,41svh)}
+#lab h2{font-size:4.5svh}
+#prompt{margin-top:2svh}
+#calm .picture{height:25svh}
+.links{margin-top:1svh;padding-top:.4svh}
+}
+@media(min-width:950px),(orientation:landscape){
+nav{padding:0 3%;top:3vh}
+article{width:min(90vw,1180px);margin:auto;display:grid;gap:0 4%;grid-template-columns:45% 51%;grid-template-rows:auto auto;align-content:center;justify-items:center}
+#cover,#why,#calm,#lab{padding:8vh 0 7vh}
+#cover .picture,#why .picture,#calm .picture,#experiment{grid-area:1/2/3/3;width:min(100%,75vh);height:auto;aspect-ratio:1;margin:0;mask-image:radial-gradient(ellipse closest-side,black 74%,transparent 120%)}
+article .picture img,#cover .picture img{object-position:center}
+#cover .copy,#why .copy,#calm .copy,#lab .copy{align-self:end;justify-self:center;width:100%}
+#cover h1{font-size:min(4.98vw,7.75vh,67px);text-align:left;margin:0}
+#play{align-self:start;justify-self:start;margin-top:8vh}
+h2,#lab h2,#calm h2,#why h2{font-size:min(4.15vw,6.2vh,54px);margin:0;text-align:left}
+ol,.links{width:100%}
+li,#calm li{padding:1.8vh 0}
+#why ol,#calm .end{width:100%;align-self:start;margin-top:4vh}
+#calm .picture,#why .picture{mask-image:radial-gradient(ellipse closest-side,black 67%,transparent 117%)}
+#lab{text-align:left}
+#experiment{mask-image:none}
+#experiment .picture{mask-image:radial-gradient(ellipse closest-side,black 80%,transparent 119%)}
+#prompt{margin-top:5vh}
+.track{margin:2vh 0 4vh;width:80%}
+.labcopy{margin:0;width:100%;align-self:start}
+.result{margin-top:5vh}
+#calm .links{justify-content:flex-start;gap:2em}
+}
+@media(orientation:landscape) and (max-height:650px){
+nav{top:1vh}
+#home{font-size:15px}
+li p,.result p{font-size:clamp(11px,2.84vh,15px);line-height:1.35}
+li,#calm li{padding:.7vh 0}
+h3{font-size:clamp(13px,3.1vh,17px);margin:0}
+#calm li svg{width:30px;height:30px;padding:4px}
+#why ol,#calm .end,.links,#prompt,.result{margin-top:2.4vh}
+#why h2,#calm h2{font-size:5.1vh}
+#why h2 br,#calm h2 br{display:none}
+.links{padding:0}.links button{font-size:13px;min-height:30px}
+#forward{bottom:0}
+#assist{min-height:32px;font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+dialog:not([open]){display:none}dialog[open]{position:fixed;inset:0;margin:auto;z-index:1001;max-height:90vh}
+ @supports not (height:1svh){:root{--nav:64px;--head:10px;--foot:12px;--bottom:12px} #player{width:min(92vw,46vh)}}
+ @supports not (inset:0){main,#stage,.scene,.layer,#film,#forest,#tree,#shade,article{top:0;bottom:0;left:0;right:0}nav{top:10px;left:0;right:0}}
+ </style></head>
+<body>
+<svg class="defs" aria-hidden="true"><defs>
+<symbol id="spark" viewBox="0 0 26 28"><path d="M13 0C15 10 16 12 26 14C16 15 15 18 13 28C11 18 10 15 0 14C10 12 11 10 13 0Z"/></symbol>
+<symbol id="again" viewBox="0 0 24 24"><path d="M3 3v6h6M4 8a9 9 0 1 1-.3 7"/></symbol>
+</defs></svg>
+<div id="scroll" aria-hidden="true"></div>
+<main>
+<nav><button id="home" aria-label="冬日科学手记，回到封面"><svg class="star"><use href="#spark"/></svg>冬日科学手记</button>
+<button id="sound" aria-label="关闭短片原声" aria-pressed="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M3 9h4l5-5v16l-5-5H3z"/><path id="wave" d="M16 8q4 4 0 8M19 5q7 7 0 14"/></svg></button></nav>
+<article id="cover" class="current">
+<div class="copy"><h1 class="mark" data-at="0">冬天，为什么<br>总被<em>静电</em>打到？</h1></div>
+<figure class="picture"><img src="./winter-ca5291d8ae.webp" alt="穿米色毛衣的女孩伸手去开门，一只橘猫仰头望着她指尖的小火花"></figure>
+<button class="cta" id="play" data-at=".5"><svg viewBox="0 0 18 20" fill="currentColor" style="fill:currentColor"><path d="M3 2 16 10 3 18Z"/></svg>播放短片 · 15 秒</button>
+</article>
+<article id="why" inert>
+<div class="copy"><h2 class="mark" data-at=".08">那一声「啪」，<br>从哪来？</h2></div>
+<figure class="picture"><img src="./winter-4e7ece0d60.webp" alt="手指还没碰到把手，细小的电火花已经跳过了缝隙"></figure>
+<ol>
+<li data-at="1.08"><i>01</i><div><h3>毛衣蹭过手臂</h3><p>毛衣和皮肤接触又分开时，一些电子会从一边转移到另一边。</p></div></li>
+<li data-at="2.38"><i>02</i><div><h3>冬天，电荷不容易散</h3><p>暖气让房间更干燥。物体表面的水分少了，电荷就容易积起来。</p></div></li>
+<li data-at="3.68"><i>03</i><div><h3>指尖的小火花</h3><p>手指靠近金属把手，电压差足够大时，电荷会突然穿过空气。啪！这就是静电放电。</p></div></li>
+</ol></article>
+<article id="lab" inert>
+<div class="copy"><h2 class="mark" data-at=".06">让纸屑飞起来</h2>
+<p id="prompt" data-at=".72">在气球上来回摩擦</p>
+<div class="track" role="progressbar" aria-label="模拟摩擦进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="fill"></div></div></div>
+<figure id="experiment">
+<div class="picture"><img src="./winter-079db57cfc.webp" alt="橘猫抬头望着桌子上方的橙色气球，旁边放着一条针织围巾"></div>
+<div id="paper" aria-hidden="true"></div>
+<button id="balloon" aria-label="摩擦气球，左右拖动或点按"><svg viewBox="0 0 64 44"><path d="M5 18Q25 3 58 10M5 18l7-13M5 18l15 3M59 28Q32 42 8 34M59 28l-14-4M59 28l-7 12" stroke-width="3.5"/></svg></button>
+</figure>
+<div class="labcopy">
+<button class="cta" id="assist"><svg viewBox="0 0 24 24"><path d="M6 11V6a1.7 1.7 0 0 1 3.4 0v4-6.8a1.7 1.7 0 0 1 3.4 0V10 4.5a1.7 1.7 0 0 1 3.4 0v6-4a1.7 1.7 0 0 1 3.4 0v8c0 5-3 8-7.5 8-3.4 0-5.2-1.7-6.9-4.6l-3.1-6c-1-2.2 1.8-3.5 3-1.6l2.6 3.6"/></svg><span>帮我搓一搓</span></button>
+<div class="result" aria-live="polite"><div id="before" data-at="1.43"><h3><svg class="star"><use href="#spark"/></svg>猜猜纸屑会怎样？</h3><p>模拟用毛衣摩擦气球。等橙色进度条填满，看看桌上的小纸片。</p></div>
+<div id="after" hidden><h3><svg class="star"><use href="#spark"/></svg>看，纸屑被吸起来了！</h3><p>带电的气球让纸屑里的正负电荷稍稍错开。近处的吸引强过远处的排斥，纸屑就飞起来了。</p></div></div>
+</div></article>
+<article id="calm" inert>
+<div class="copy"><h2 class="mark" data-at=".04">给冬天，<br>多一点湿润</h2></div>
+<figure class="picture"><img src="./winter-109d43939d.webp" alt="窗外飘着雪，橘猫在温暖的窗台上睡着了，旁边的加湿器冒着薄雾"></figure>
+<div class="end"><ol>
+<li data-at=".85"><svg viewBox="0 0 24 24"><path d="M12 2Q5 12 5 15a7 7 0 0 0 14 0q0-3-7-13Z" fill="#c5e4f9"/><path d="M8 15q0 3 3 4"/></svg><div><h3>给双手抹点护手霜</h3><p>洗完手，趁皮肤还没干透，给指尖也涂一点。</p></div></li>
+<li data-at="1.95"><svg viewBox="0 0 24 24"><path d="m8 3-4 2-3 7 4 2 2-4-1 11h12l-1-11 2 4 4-2-3-7-4-2q-4 4-8 0Z" fill="#fff0ce"/><path d="M7 18h10M7 4q5 7 10 0"/></svg><div><h3>在毛衣里穿件棉衫</h3><p>贴身穿柔软、吸湿的棉质衣物，减少化纤与皮肤反复摩擦。</p></div></li>
+<li data-at="3.05"><svg viewBox="0 0 24 24"><path d="M8 9h8q4 2 4 10l-2 3H6l-2-3q0-8 4-10Z" fill="#fffaf3"/><path d="M12 6c-4-3 3-3 0-6M7 12h10"/><circle cx="12" cy="17" r="1"/></svg><div><h3>让房间别太干</h3><p>开暖气时留意室内湿度。空气太干，可以适当加湿。</p></div></li>
+</ol>
+<div class="links"><button id="restart"><svg><use href="#again"/></svg>重新体验</button><button id="sources"><svg viewBox="0 0 26 22"><path d="M13 5Q8 1 2 3v15q6-2 11 2 5-4 11-2V3q-6-2-11 2v15"/></svg>资料来源</button></div>
+</div></article>
+<button id="forward" aria-label="读一读静电的原理"><svg viewBox="0 0 28 28"><path d="m5 10 9 9 9-9" stroke-width="2.5"/></svg></button>
+</main>
+<dialog id="player" aria-label="冬天为什么总被静电电到，15 秒短片">
+<video id="movie" playsinline webkit-playsinline x5-playsinline="true" controls preload="metadata" poster="./winter-75f25ee01e.jpeg" src="./winter-0e72d08bcb.mp4"></video><button id="fallback" hidden style="position:absolute;left:12%;top:54%;width:76%;border-radius:24px;background:#fff1df;padding:10px">短片暂时未加载，先看图文</button>
+<button class="close" aria-label="关闭短片"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+</dialog>
+<dialog id="credits" aria-label="资料来源">
+<h3>资料来源</h3>
+<p>气球实验是互动示意，实际效果还与材料、湿度、距离和纸屑的重量有关。</p>
+<a href="https://www.scienceworld.ca/resource/static-electricity/" target="_blank" rel="noopener">Science World · 静电与电荷转移</a>
+<a href="https://www.exploratorium.edu/diy-exhibits/static-tube" target="_blank" rel="noopener">探索馆 · 静电怎样吸起纸屑</a>
+<a href="https://www.huadu.gov.cn/gzhdqxj/gkmlpt/content/10/10599/post_10599033.html" target="_blank" rel="noopener">中国气象科普网 · 冬季如何防静电</a>
+<button class="close">回到手记</button></dialog>
+<script>
+document.querySelectorAll('dialog').forEach(function(d){
+ if(!d.showModal){
+ d.showModal=function(){d.setAttribute('open','');d.style.boxShadow='0 0 0 180vmax #0009'}
+ d.close=function(){d.removeAttribute('open');if(d.onclose)d.onclose()}
+ }
+})
+
+const $=id=>document.getElementById(id),movie=$('movie'),player=$('player'),ball=$('balloon')
+const scenes=[...document.querySelectorAll('article')],reduce=matchMedia('(prefers-reduced-motion:reduce)')
+let current=0,started=0,auto=0,drag=null,reveal=0,charge=0
+const read=new Set()
+document.querySelectorAll('[data-at]').forEach(e=>e.style.setProperty('--delay',e.dataset.at+'s'))
+function syncSound(){
+ const enabled=!movie.muted
+ $('sound').setAttribute('aria-label',enabled?'关闭短片原声':'开启短片原声')
+ $('sound').setAttribute('aria-pressed',String(enabled))
+ $('wave').setAttribute('d',enabled?'M16 8q4 4 0 8M19 5q7 7 0 14':'M16 9l6 6m0-6-6 6')
+}
+$('sound').onclick=()=>{movie.muted=!movie.muted;syncSound()}
+movie.onvolumechange=syncSound
+$('play').onclick=()=>{
+ player.showModal()
+ if(movie.error)movie.load();try{movie.currentTime=0}catch(e){}
+ Promise.resolve(movie.play()).catch(()=>{})
+}
+player.onclose=()=>movie.pause()
+ movie.onerror=()=>{$('fallback').hidden=false}
+ movie.onplaying=()=>{$('fallback').hidden=true}
+ $('fallback').onclick=()=>{player.close();go(1)}
+movie.onended=()=>{if(player.hasAttribute('open')){player.close();go(1)}}
+$('sources').onclick=()=>$('credits').showModal()
+document.querySelectorAll('dialog').forEach(d=>{
+ d.querySelector('.close').onclick=()=>d.close()
+ d.addEventListener('click',e=>{
+  const box=d.getBoundingClientRect()
+  if(e.target===d&&(e.clientX<box.left||e.clientY<box.top||e.clientX>box.right||e.clientY>box.bottom))d.close()
+ })
+})
+function select(n){
+ if(current===n)return
+ if(performance.now()-started>4300)read.add(current)
+ started=performance.now()
+ const old=scenes[current],next=scenes[n]
+ old.querySelectorAll('[data-at]').forEach(el=>{el.style.opacity=getComputedStyle(el).opacity})
+ old.classList.remove('current');old.inert=true
+ next.querySelectorAll('[data-at]').forEach(el=>el.style.removeProperty('opacity'))
+ next.classList.toggle('seen',read.has(n));next.classList.add('current');next.inert=false
+ current=n
+ $('forward').hidden=n===3
+ $('forward').setAttribute('aria-label',['读一读静电的原理','试试气球实验','了解冬季防静电方法'][n]||'继续')
+}
+const lengthY=()=>Math.max(1,document.documentElement.scrollHeight-innerHeight)
+function follow(){
+ const p=scrollY/lengthY()*3,idx=Math.max(0,Math.min(3,Math.round(p)))
+ if(Math.abs(p-current)>.55)select(idx)
+}
+function go(i){
+ const n=Math.min(3,Math.max(0,i))
+
+ scrollTo(0,lengthY()*n/3)
+ select(n)
+}
+addEventListener('scroll',follow,{passive:true})
+addEventListener('resize',follow)
+addEventListener('keydown',e=>{
+ if(document.querySelector('dialog[open]'))return
+ if(['ArrowDown','ArrowUp','PageDown','PageUp','ArrowRight','ArrowLeft'].includes(e.key)){
+ e.preventDefault();go(current+(['PageUp','ArrowUp','ArrowLeft'].includes(e.key)?-1:1))
+ }
+})
+$('forward').onclick=()=>go(current+1)
+$('home').onclick=()=>go(0)
+$('restart').onclick=()=>{read.clear();reset();go(0)}
+const papers=Array.from({length:17},(_,i)=>{
+ const el=document.createElement('i')
+ el.className='scrap'
+ el.style.width=(3+(i%4)*.5)+'%';el.style.height=(1.8+(i%3)*.42)+'%'
+ $('paper').append(el)
+ return el
+})
+function scatter(lift){
+ papers.forEach((el,i)=>{
+  const angle=.43+(i%12)*.21
+  const caught=lift&&i<12
+  el.style.transitionDelay=caught?(i%6)*.08+'s':'0s'
+  el.style.left=(caught?54.8-(16+i%4)*Math.cos(angle):15+((i*13)%46))+'%'
+  el.style.top=(caught?28+(18+(i*3)%6)*Math.sin(angle):84+((i*7)%10))+'%'
+  el.style.rotate=(caught?i*31:((i*43)%70)-35)+'deg'
+ })
+}
+function setCharge(value){
+ charge=Math.min(1,Math.max(0,value))
+ $('fill').style.transform='scaleX('+charge+')'
+ $('fill').parentNode.setAttribute('aria-valuenow',Math.round(100*charge))
+ ball.firstElementChild.style.opacity=charge?0:1
+ ball.firstElementChild.style.visibility=charge?'hidden':'visible'
+ if(charge>=1){
+  cancelAnimationFrame(auto);auto=0
+  scatter(true);$('prompt').textContent='气球带电了，仔细看！'
+  $('assist').lastElementChild.textContent='再试一次'
+  reveal=setTimeout(()=>{
+   $('before').hidden=true;$('after').hidden=false
+   if(!reduce.matches)$('after').animate([{opacity:0,filter:'blur(3px)'},{opacity:1,filter:'none'}],{duration:1100,easing:'ease-out'})
+  },reduce.matches?0:1150)
+ }
+}
+function reset(){
+ cancelAnimationFrame(auto);auto=0;clearTimeout(reveal);drag=null;scatter(false);setCharge(0)
+ $('before').hidden=false;$('after').hidden=true
+ $('prompt').textContent='在气球上来回摩擦'
+ $('assist').lastElementChild.textContent='帮我搓一搓'
+}
+ball.onpointerdown=e=>{
+ if(charge===1||auto)return
+ ball.setPointerCapture(e.pointerId)
+ drag={id:e.pointerId,x:e.clientX,y:e.clientY,width:ball.offsetWidth}
+}
+ball.onpointermove=e=>{
+ if(!drag||e.pointerId!==drag.id||charge===1||auto)return
+ const delta=Math.hypot(e.clientX-drag.x,e.clientY-drag.y)
+ drag.x=e.clientX;drag.y=e.clientY
+ setCharge(charge+delta/(drag.width*2.55))
+}
+ball.onlostpointercapture=()=>drag=null
+ball.onclick=()=>{if(charge<1&&!auto)setCharge(charge+.17)}
+$('assist').onclick=()=>{
+ if(charge>=1)return reset()
+ if(auto)return
+ const start=performance.now(),q=charge
+ function rub(now){
+  setCharge(reduce.matches?1:q+Math.max(0,now-start)/1750)
+  if(charge<1)auto=requestAnimationFrame(rub)
+ }
+ auto=requestAnimationFrame(rub)
+}
+reset();follow()
+</script></body></html>

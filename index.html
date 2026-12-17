@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta name="format-detection" content="telephone=no">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta charset="utf-8"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090806"><title>为什么要做复利投资？</title>
+<style>@supports not (height: 1svh){
+*{box-sizing:border-box}
+:root{--gold:#ffdb8d;--cream:#fff5e2;--muted:#d2caba;--line:#766849;--serif:Athelas,"Times New Roman","Songti SC","Noto Serif CJK SC","Noto Serif SC","Source Han Serif SC",STSong,SimSun,serif;--nav:calc(env(safe-area-inset-top) + min(9vh,82px));--bottom:max(12px,env(safe-area-inset-bottom));color-scheme:dark}
+body,h1,h2,p,figure{margin:0}
+html{background:#080705;scrollbar-width:none}
+html::-webkit-scrollbar{display:none}
+body{color:var(--cream);font:17px/1.65 var(--serif);-webkit-font-smoothing:antialiased}
+button,input{cursor:pointer;color:inherit;font:inherit;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button{background:none;border:0;padding:0}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+button:hover,a:hover{color:var(--gold)}
+#road{height:470vh;height:470vh}
+#stage,nav,.layer,#film,#forest,#tree,#shade,.scene{position:fixed;inset:0}
+#stage{overflow:hidden;isolation:isolate;background:#080705}
+#film{background:#000}
+#tree,#forest,#film video{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+#forest{height:76%;object-position:50% 20%;filter:blur(5px);mask-image:linear-gradient(black 0%,transparent 88%);opacity:0}
+#shade{background:linear-gradient(to bottom,#0009,transparent 16%,transparent 52%,#05030122 63%,#050402d4 84%,#030201ed)}
+#tree{opacity:0}
+nav{bottom:auto;z-index:7;max-width:1230px;margin:auto;padding:env(safe-area-inset-top) 7% 0;display:flex;align-items:center;height:var(--nav);min-height:48px;gap:16px;text-shadow:0 1px 8px #000}
+#brand{font-size:20px;letter-spacing:.12em;margin-right:auto;padding:6px 0}
+#jump{font-size:14px;letter-spacing:.08em;line-height:2.1;padding:0 19px;border:1px solid #ffe5b6d9;border-radius:99px;backdrop-filter:blur(18px);background:#18100233}
+#sound,#replay{display:grid;place-items:center;width:40px;height:42px}
+#replay{margin-right:-10px}
+nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linejoin:round;stroke-linecap:round;filter:drop-shadow(0 1px 4px #000)}
+[hidden]{display:none!important}
+.scene,.layer{pointer-events:none;opacity:0}
+.layer{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;bottom:calc(11vh + var(--bottom));bottom:calc(11vh + var(--bottom))}
+#caption{bottom:calc(17vh + var(--bottom));font-size:clamp(20px,6.4vw,34px);letter-spacing:.085em;white-space:nowrap;text-shadow:0 2px 12px black}
+h1,h2{font-weight:500;line-height:1.31}
+h1{font-size:min(13.6vw,7.25vh,79px);text-align:center;letter-spacing:.048em;text-shadow:0 4px 24px #000b}
+h1 span{display:block;color:var(--gold);text-indent:.4em}
+#meter{position:fixed;left:10%;right:10%;bottom:calc(9vh + var(--bottom));height:1px;background:linear-gradient(90deg,transparent,#fff9 12%,#fff9 88%,transparent)}
+#bar{display:block;height:1px;background:linear-gradient(90deg,transparent,#ffe6ac);position:relative;width:0}
+#bar:after,.shine:after{content:"";position:absolute;right:0;top:-1px;width:60px;height:3px;background:linear-gradient(90deg,transparent,#ffda82,white,#ffda82,transparent);filter:drop-shadow(0 0 5px #ffab36);border-radius:50%;transform:translateX(50%)}
+#down{position:fixed;z-index:5;bottom:var(--bottom);left:calc(50% - 30px);width:60px;height:clamp(38px,7vh,66px);display:grid;place-items:center}
+#down svg{width:25px;animation:breath 3s ease-in-out infinite}
+@keyframes breath{50%{opacity:.42}}
+.scene{display:grid;place-items:center;top:var(--nav);bottom:calc(var(--bottom) + 6vh);width:87%;max-width:520px;margin:auto}
+.wrap{width:100%;min-width:0}
+h2{font-size:clamp(27px,min(9.1vw,5.15vh),50px);letter-spacing:.02em}
+p{color:var(--muted)}
+.lead,.takeaway,.insight,#note{font-size:clamp(15px,min(4.35vw,2.15vh),20px);line-height:1.72;letter-spacing:.025em}
+.lead{margin-top:2.2vh}
+#why h2{font-size:min(10.9vw,5.7vh,58px)}
+.math{margin:4vh 0;font-size:clamp(19px,min(5.7vw,3.1vh),31px);font-variant-numeric:tabular-nums}
+.math p{display:flex;justify-content:space-between;align-items:baseline;line-height:2.5;color:inherit}
+.math p+p{border-top:1px solid #edd29955}
+.math b{font-size:.79em;font-weight:400;color:#cfc3ac}
+.math strong{font-size:1.35em;font-style:italic;margin-left:.15em}
+strong,.amount,output{font-weight:400;color:var(--gold)}
+.shine{transform-origin:left center;width:130px;height:1px;position:relative;background:linear-gradient(90deg,transparent,#e9b666,transparent);margin:0 0 3vh}
+.shine:after{right:62%}
+.takeaway{font-size:clamp(16px,min(4.65vw,2.4vh),24px);color:var(--cream)}
+#time h2,#calc h2{text-align:center}
+#time .lead,#calc .lead,#note{text-align:center;margin-top:1.5vh}
+.amount{display:block;font-size:min(15.4vw,8.95vh,83px);line-height:1.14;margin-top:1.2vh;font-style:italic;text-align:center;letter-spacing:-.025em;font-variant-numeric:lining-nums tabular-nums;text-shadow:0 0 28px #e6992650}
+#result.long{font-size:min(13.1vw,8vh,65px)}
+#result.longer{font-size:min(11.7vw,7vh,60px)}
+#note{margin:1vh 0 0;color:#d4c19f}
+#plot{display:block;margin:1.6vh 0 .8vh;width:100%;height:min(30vh,72vw,320px);overflow:visible;font-family:Athelas,"Songti SC",serif}
+figcaption{display:flex;justify-content:center;gap:7vw;font-size:14px;color:var(--muted);margin-bottom:2.5vh}
+figcaption span{display:flex;gap:10px;align-items:center;white-space:nowrap}
+figcaption span:before{content:"";width:28px;border-top:2px solid var(--gold);box-shadow:0 0 7px #f8bc57aa}
+figcaption span+span:before{border-top:1px dashed #ccc;box-shadow:none}
+.insight{margin-top:1.8vh;color:#e0d6c6;font-size:clamp(14px,min(4vw,2vh),18px)}
+.controls{margin-top:4vh}
+.control label{display:flex;align-items:center;justify-content:space-between;font-size:clamp(16px,min(4.25vw,2.45vh),21px)}
+.control output{font-size:1.15em;font-variant-numeric:tabular-nums}
+.control+.control{margin-top:2.55vh}
+.scale{display:flex;justify-content:space-between;color:#c2b8a6;font-size:13px;line-height:1.2}
+input[type=range]{display:block;appearance:none;-webkit-appearance:none;width:100%;padding:0;margin:0;height:clamp(34px,5vh,46px);background:transparent;--fill:linear-gradient(90deg,#d89e4c,#fff4cf var(--at),#625c50 var(--at))}
+input::-webkit-slider-runnable-track{background:var(--fill);height:3px;border-radius:4px}
+input::-moz-range-track{background:var(--fill);height:3px;border-radius:4px}
+input::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;height:18px;width:18px;margin-top:-7.5px;border-radius:50%;background:#fff2c9;box-shadow:0 0 12px #ffbb56aa;transition:transform .25s}
+input:active::-webkit-slider-thumb{transform:scale(1.15)}
+input::-moz-range-thumb{height:18px;width:18px;border:none;border-radius:50%;background:#fff2c9;box-shadow:0 0 12px #ffbb56aa}
+.actions{margin-top:2.5vh;display:flex;gap:25px;justify-content:center;color:var(--gold);font-size:15px}
+.actions button{min-height:42px}
+.warning{font-size:13px;color:#bab3a6;text-align:center;margin-top:1vh}
+dialog{background:#16130f;color:var(--cream);padding:30px;border:1px solid #79643c77;border-radius:20px;width:min(89%,480px);max-height:85vh}
+dialog::backdrop{background:#000b;backdrop-filter:blur(14px)}
+dialog p{margin-top:16px;font-size:16px}
+dialog a,dialog button{color:var(--gold)}
+dialog a+a{margin-left:12px}
+dialog button{display:block;margin:22px auto 0;min-width:85px}
+@media(max-aspect-ratio:799/1000){
+#tree,#film{height:calc(100% - var(--rise,0%));mask-image:linear-gradient(black 0%,black calc(100% - var(--feather,0%)),transparent 100%)}
+#tree,#film video{object-position:center 83%}
+#heading{bottom:calc(9vh + var(--bottom))}
+}
+@media(min-aspect-ratio:4/5){
+#film,#tree{width:min(63vw,56.25vh);left:71%;transform:translateX(-50%);mask-image:linear-gradient(90deg,transparent,black 19%,black 82%,transparent)}
+#film video,#tree{object-fit:cover;object-position:50% 50%}
+#shade{background:linear-gradient(#08070588,transparent 15%,transparent 73%,#080705d9),linear-gradient(90deg,#080705 20%,transparent 64%)}
+#forest{width:65%;left:auto;height:100%;mask-image:radial-gradient(ellipse at 70% 24%,#000,transparent 70%);object-position:50% 5%}
+.layer{width:53%;justify-content:center;bottom:7vh}
+#caption{width:53%;bottom:0;top:36vh;text-align:center;font-size:min(2.3vw,3.8vh)}
+#meter{left:13%;right:60%;bottom:21vh}
+h1{font-size:min(6vw,10vh,95px);text-align:left}
+h1 span{text-indent:0}
+#why{max-width:610px}
+}
+@media(min-width:950px),(orientation:landscape) and (max-height:600px){
+.scene:not(#why){max-width:1100px}
+#time .wrap,#calc .wrap{display:grid;grid-template-columns:42% 52%;gap:6%;align-items:center}
+#time h2,#calc h2,#time .lead,#calc .lead,.amount,#note{text-align:left}
+h2{font-size:min(4vw,5.5vh,52px)}
+.amount{font-size:min(7vw,10vh,92px)}
+#result.long{font-size:min(5.8vw,8vh,70px)}
+#result.longer{font-size:min(5.3vw,8vh,64px)}
+#plot{height:min(40vh,340px)}
+figcaption{gap:5vw}
+.controls{margin-top:0}
+}
+@media(max-height:680px){
+.lead,.takeaway,.insight,#note{font-size:14px}
+.control+.control{margin-top:1.4vh}
+.actions{margin-top:1.2vh}
+#plot{height:26vh}
+figcaption,.insight{margin:1vh 0}
+#time .scale{display:none}
+.warning{margin:0;font-size:12px}
+#time .lead br{display:none}
+.controls{margin-top:1.6vh}
+#calc .lead{margin-top:1vh}
+}
+@media(orientation:landscape) and (max-height:600px){
+:root{--nav:46px;--bottom:2px}
+#why{max-width:90%}
+#why .wrap{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center}
+#why h2{font-size:7vh}
+#time .lead br{display:block}
+#plot{height:44vh}
+#time .insight,#calc .scale,#time .scale,.shine{display:none}
+.control label,.takeaway,figcaption{font-size:13px}
+.control+.control{margin-top:0}
+.math{margin-top:0}
+input[type=range]{height:26px}
+#jump{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+}
+
+*{box-sizing:border-box}
+:root{--gold:#ffdb8d;--cream:#fff5e2;--muted:#d2caba;--line:#766849;--serif:Athelas,"Times New Roman","Songti SC","Noto Serif CJK SC","Noto Serif SC","Source Han Serif SC",STSong,SimSun,serif;--nav:calc(env(safe-area-inset-top) + min(9svh,82px));--bottom:max(12px,env(safe-area-inset-bottom));color-scheme:dark}
+body,h1,h2,p,figure{margin:0}
+html{background:#080705;scrollbar-width:none}
+html::-webkit-scrollbar{display:none}
+body{color:var(--cream);font:17px/1.65 var(--serif);-webkit-font-smoothing:antialiased}
+button,input{cursor:pointer;color:inherit;font:inherit;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button{background:none;border:0;padding:0}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+button:hover,a:hover{color:var(--gold)}
+#road{height:470vh;height:470svh}
+#stage,nav,.layer,#film,#forest,#tree,#shade,.scene{position:fixed;inset:0}
+#stage{overflow:hidden;isolation:isolate;background:#080705}
+#film{background:#000}
+#tree,#forest,#film video{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+#forest{height:76%;object-position:50% 20%;filter:blur(5px);mask-image:linear-gradient(black 0%,transparent 88%);opacity:0}
+#shade{background:linear-gradient(to bottom,#0009,transparent 16%,transparent 52%,#05030122 63%,#050402d4 84%,#030201ed)}
+#tree{opacity:0}
+nav{bottom:auto;z-index:7;max-width:1230px;margin:auto;padding:env(safe-area-inset-top) 7% 0;display:flex;align-items:center;height:var(--nav);min-height:48px;gap:16px;text-shadow:0 1px 8px #000}
+#brand{font-size:20px;letter-spacing:.12em;margin-right:auto;padding:6px 0}
+#jump{font-size:14px;letter-spacing:.08em;line-height:2.1;padding:0 19px;border:1px solid #ffe5b6d9;border-radius:99px;backdrop-filter:blur(18px);background:#18100233}
+#sound,#replay{display:grid;place-items:center;width:40px;height:42px}
+#replay{margin-right:-10px}
+nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linejoin:round;stroke-linecap:round;filter:drop-shadow(0 1px 4px #000)}
+[hidden]{display:none!important}
+.scene,.layer{pointer-events:none;opacity:0}
+.layer{display:flex;flex-direction:column;align-items:center;justify-content:end;bottom:calc(11vh + var(--bottom));bottom:calc(11svh + var(--bottom))}
+#caption{bottom:calc(17svh + var(--bottom));font-size:clamp(20px,6.4vw,34px);letter-spacing:.085em;white-space:nowrap;text-shadow:0 2px 12px black}
+h1,h2{font-weight:500;line-height:1.31}
+h1{font-size:min(13.6vw,7.25svh,79px);text-align:center;letter-spacing:.048em;text-shadow:0 4px 24px #000b}
+h1 span{display:block;color:var(--gold);text-indent:.4em}
+#meter{position:fixed;left:10%;right:10%;bottom:calc(9svh + var(--bottom));height:1px;background:linear-gradient(90deg,transparent,#fff9 12%,#fff9 88%,transparent)}
+#bar{display:block;height:1px;background:linear-gradient(90deg,transparent,#ffe6ac);position:relative;width:0}
+#bar:after,.shine:after{content:"";position:absolute;right:0;top:-1px;width:60px;height:3px;background:linear-gradient(90deg,transparent,#ffda82,white,#ffda82,transparent);filter:drop-shadow(0 0 5px #ffab36);border-radius:50%;transform:translateX(50%)}
+#down{position:fixed;z-index:5;bottom:var(--bottom);left:calc(50% - 30px);width:60px;height:clamp(38px,7svh,66px);display:grid;place-items:center}
+#down svg{width:25px;animation:breath 3s ease-in-out infinite}
+@keyframes breath{50%{opacity:.42}}
+.scene{display:grid;place-items:center;top:var(--nav);bottom:calc(var(--bottom) + 6svh);width:87%;max-width:520px;margin:auto}
+.wrap{width:100%;min-width:0}
+h2{font-size:clamp(27px,min(9.1vw,5.15svh),50px);letter-spacing:.02em}
+p{color:var(--muted)}
+.lead,.takeaway,.insight,#note{font-size:clamp(15px,min(4.35vw,2.15svh),20px);line-height:1.72;letter-spacing:.025em}
+.lead{margin-top:2.2svh}
+#why h2{font-size:min(10.9vw,5.7svh,58px)}
+.math{margin:4svh 0;font-size:clamp(19px,min(5.7vw,3.1svh),31px);font-variant-numeric:tabular-nums}
+.math p{display:flex;justify-content:space-between;align-items:baseline;line-height:2.5;color:inherit}
+.math p+p{border-top:1px solid #edd29955}
+.math b{font-size:.79em;font-weight:400;color:#cfc3ac}
+.math strong{font-size:1.35em;font-style:italic;margin-left:.15em}
+strong,.amount,output{font-weight:400;color:var(--gold)}
+.shine{transform-origin:left center;width:130px;height:1px;position:relative;background:linear-gradient(90deg,transparent,#e9b666,transparent);margin:0 0 3svh}
+.shine:after{right:62%}
+.takeaway{font-size:clamp(16px,min(4.65vw,2.4svh),24px);color:var(--cream)}
+#time h2,#calc h2{text-align:center}
+#time .lead,#calc .lead,#note{text-align:center;margin-top:1.5svh}
+.amount{display:block;font-size:min(15.4vw,8.95svh,83px);line-height:1.14;margin-top:1.2svh;font-style:italic;text-align:center;letter-spacing:-.025em;font-variant-numeric:lining-nums tabular-nums;text-shadow:0 0 28px #e6992650}
+#result.long{font-size:min(13.1vw,8svh,65px)}
+#result.longer{font-size:min(11.7vw,7svh,60px)}
+#note{margin:1svh 0 0;color:#d4c19f}
+#plot{display:block;margin:1.6svh 0 .8svh;width:100%;height:min(30svh,72vw,320px);overflow:visible;font-family:Athelas,"Songti SC",serif}
+figcaption{display:flex;justify-content:center;gap:7vw;font-size:14px;color:var(--muted);margin-bottom:2.5svh}
+figcaption span{display:flex;gap:10px;align-items:center;white-space:nowrap}
+figcaption span:before{content:"";width:28px;border-top:2px solid var(--gold);box-shadow:0 0 7px #f8bc57aa}
+figcaption span+span:before{border-top:1px dashed #ccc;box-shadow:none}
+.insight{margin-top:1.8svh;color:#e0d6c6;font-size:clamp(14px,min(4vw,2svh),18px)}
+.controls{margin-top:4svh}
+.control label{display:flex;align-items:center;justify-content:space-between;font-size:clamp(16px,min(4.25vw,2.45svh),21px)}
+.control output{font-size:1.15em;font-variant-numeric:tabular-nums}
+.control+.control{margin-top:2.55svh}
+.scale{display:flex;justify-content:space-between;color:#c2b8a6;font-size:13px;line-height:1.2}
+input[type=range]{display:block;appearance:none;-webkit-appearance:none;width:100%;padding:0;margin:0;height:clamp(34px,5svh,46px);background:transparent;--fill:linear-gradient(90deg,#d89e4c,#fff4cf var(--at),#625c50 var(--at))}
+input::-webkit-slider-runnable-track{background:var(--fill);height:3px;border-radius:4px}
+input::-moz-range-track{background:var(--fill);height:3px;border-radius:4px}
+input::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;height:18px;width:18px;margin-top:-7.5px;border-radius:50%;background:#fff2c9;box-shadow:0 0 12px #ffbb56aa;transition:transform .25s}
+input:active::-webkit-slider-thumb{transform:scale(1.15)}
+input::-moz-range-thumb{height:18px;width:18px;border:none;border-radius:50%;background:#fff2c9;box-shadow:0 0 12px #ffbb56aa}
+.actions{margin-top:2.5svh;display:flex;gap:25px;justify-content:center;color:var(--gold);font-size:15px}
+.actions button{min-height:42px}
+.warning{font-size:13px;color:#bab3a6;text-align:center;margin-top:1svh}
+dialog{background:#16130f;color:var(--cream);padding:30px;border:1px solid #79643c77;border-radius:20px;width:min(89%,480px);max-height:85svh}
+dialog::backdrop{background:#000b;backdrop-filter:blur(14px)}
+dialog p{margin-top:16px;font-size:16px}
+dialog a,dialog button{color:var(--gold)}
+dialog a+a{margin-left:12px}
+dialog button{display:block;margin:22px auto 0;min-width:85px}
+@media(max-aspect-ratio:799/1000){
+#tree,#film{height:calc(100% - var(--rise,0%));mask-image:linear-gradient(black 0%,black calc(100% - var(--feather,0%)),transparent 100%)}
+#tree,#film video{object-position:center 83%}
+#heading{bottom:calc(9svh + var(--bottom))}
+}
+@media(min-aspect-ratio:4/5){
+#film,#tree{width:min(63vw,56.25vh);left:71%;transform:translateX(-50%);mask-image:linear-gradient(90deg,transparent,black 19%,black 82%,transparent)}
+#film video,#tree{object-fit:cover;object-position:50% 50%}
+#shade{background:linear-gradient(#08070588,transparent 15%,transparent 73%,#080705d9),linear-gradient(90deg,#080705 20%,transparent 64%)}
+#forest{width:65%;left:auto;height:100%;mask-image:radial-gradient(ellipse at 70% 24%,#000,transparent 70%);object-position:50% 5%}
+.layer{width:53%;justify-content:center;bottom:7vh}
+#caption{width:53%;bottom:0;top:36vh;text-align:center;font-size:min(2.3vw,3.8vh)}
+#meter{left:13%;right:60%;bottom:21vh}
+h1{font-size:min(6vw,10vh,95px);text-align:left}
+h1 span{text-indent:0}
+#why{max-width:610px}
+}
+@media(min-width:950px),(orientation:landscape) and (max-height:600px){
+.scene:not(#why){max-width:1100px}
+#time .wrap,#calc .wrap{display:grid;grid-template-columns:42% 52%;gap:6%;align-items:center}
+#time h2,#calc h2,#time .lead,#calc .lead,.amount,#note{text-align:left}
+h2{font-size:min(4vw,5.5svh,52px)}
+.amount{font-size:min(7vw,10svh,92px)}
+#result.long{font-size:min(5.8vw,8svh,70px)}
+#result.longer{font-size:min(5.3vw,8svh,64px)}
+#plot{height:min(40svh,340px)}
+figcaption{gap:5vw}
+.controls{margin-top:0}
+}
+@media(max-height:680px){
+.lead,.takeaway,.insight,#note{font-size:14px}
+.control+.control{margin-top:1.4svh}
+.actions{margin-top:1.2svh}
+#plot{height:26svh}
+figcaption,.insight{margin:1svh 0}
+#time .scale{display:none}
+.warning{margin:0;font-size:12px}
+#time .lead br{display:none}
+.controls{margin-top:1.6svh}
+#calc .lead{margin-top:1svh}
+}
+@media(orientation:landscape) and (max-height:600px){
+:root{--nav:46px;--bottom:2px}
+#why{max-width:90%}
+#why .wrap{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center}
+#why h2{font-size:7svh}
+#time .lead br{display:block}
+#plot{height:44svh}
+#time .insight,#calc .scale,#time .scale,.shine{display:none}
+.control label,.takeaway,figcaption{font-size:13px}
+.control+.control{margin-top:0}
+.math{margin-top:0}
+input[type=range]{height:26px}
+#jump{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+dialog:not([open]){display:none}dialog[open]{position:fixed;inset:0;margin:auto;z-index:1001;max-height:90vh}
+ @supports not (height:1svh){:root{--nav:64px;--head:10px;--foot:12px;--bottom:12px} #player{width:min(92vw,46vh)}}
+ @supports not (inset:0){main,#stage,.scene,.layer,#film,#forest,#tree,#shade,article{top:0;bottom:0;left:0;right:0}nav{top:10px;left:0;right:0}}
+ </style></head>
+<body>
+<div id="road" aria-hidden="true"></div>
+<main id="stage">
+<div id="film"><video id="movie" muted playsinline webkit-playsinline x5-playsinline="true" preload="auto" poster="./growth-72349d9429.jpeg" src="./growth-728feacadc.mp4" aria-label="一颗发光的种子从掌心生根发芽，长成一棵金色大树"></video></div>
+<img id="tree" src="./growth-baf3e59a2d.jpeg" alt=""><img id="forest" alt="">
+<div id="shade"></div>
+<nav><button id="brand" aria-label="回到开头">复利</button>
+<button id="replay" aria-label="重播短片" hidden><svg viewBox="0 0 24 24"><path d="M4 10a8.2 8.2 0 1 1 1.5 7M4 4v6h6"/></svg></button>
+<button id="sound" aria-label="开启原声"><svg viewBox="0 0 24 24"><path d="M3 9h4l6-6v18l-6-6H3z"/><path id="wave" d="m17 10 5 5m0-5-5 5"/></svg></button>
+<button id="jump">算一算</button></nav>
+<div id="caption" class="layer"></div>
+<header id="heading" class="layer"><h1>为什么要做<span>复利投资？</span></h1></header>
+<div id="meter"><i id="bar"></i></div>
+<section id="why" class="scene"><div class="wrap">
+<div><h2><span class="question">多出来的 25 元，</span><br><span class="answer">从哪来？</span></h2>
+<p class="lead">假设投入 10,000 元，每年收益率都是 5%。第一年赚了 500 元。如果把它也投进去，第二年就能用 10,500 元来计算收益。</p></div>
+<div><div class="math">
+<p><b>第一年</b><span>10,000 × 5% = <strong>500</strong></span></p>
+<p><b>第二年</b><span>10,500 × 5% = <strong>525</strong></span></p>
+</div><div class="shine"></div>
+<p class="takeaway"><span class="first">第一年赚的 500 元，又赚了 <strong>25 元</strong>。</span><br><span class="last">收益也能带来收益，这就是复利。</span></p></div>
+</div></section>
+<section class="scene" id="time"><div class="wrap">
+<div class="reveal"><h2>时间，拉开差距。</h2>
+<p class="lead">本金 1 万元，每年收益率 5%。<br><span id="yearsText">30</span> 年后，复利比单利多赚约</p>
+<output id="diff" class="amount" for="spanYears">+¥18,219</output></div>
+<div>
+<figure><svg id="plot" role="img" aria-label="复利与单利的本息变化"></svg>
+<figcaption><span>复利 · 收益再投</span><span>单利 · 只计本金</span></figcaption></figure>
+<div class="control"><label for="spanYears">投资年限<output id="spanValue" for="spanYears">30 年</output></label>
+<input id="spanYears" type="range" min="5" max="30" value="30">
+<div class="scale" aria-hidden="true"><span>5 年</span><span>10 年</span><span>15 年</span><span>20 年</span><span>25 年</span><span>30 年</span></div></div>
+<p class="insight">前 10 年，复利累计多赚约 1,289 元。到了第 30 年，仅这一年就多赚约 1,558 元。</p>
+</div></div></section>
+<section class="scene" id="calc"><div class="wrap">
+<div class="reveal"><h2>算算你的复利。</h2>
+<p class="lead">按你的假设，期末本息合计约为</p>
+<output class="amount" id="result" for="principal rate term">¥43,219</output>
+<p id="note"></p></div>
+<div class="controls">
+<div class="control"><label for="principal">初始本金<output id="principalValue" for="principal"></output></label>
+<input id="principal" type="range" min="0" max="100" value="25">
+<div class="scale" aria-hidden="true"><span>1 千</span><span>1 万</span><span>5 万</span><span>10 万</span><span>50 万</span></div></div>
+<div class="control"><label for="rate">假设年化收益率<output id="rateValue" for="rate"></output></label>
+<input id="rate" type="range" min="-5" max="15" step=".5" value="5">
+<div class="scale" aria-hidden="true"><span>−5%</span><span>0%</span><span>5%</span><span>10%</span><span>15%</span></div></div>
+<div class="control"><label for="term">投资年限<output id="termValue" for="term"></output></label>
+<input id="term" type="range" min="5" max="30" value="30">
+<div class="scale" aria-hidden="true"><span>5 年</span><span>10 年</span><span>15 年</span><span>20 年</span><span>25 年</span><span>30 年</span></div></div>
+<div class="actions"><button id="reset">重置</button><button id="details">计算说明</button><button id="return">重看短片</button></div><p class="warning">仅为假设测算。实际收益会波动，本金也可能亏损。</p></div>
+</div></section>
+<button id="tapPlay" hidden style="position:fixed;top:48%;left:50%;transform:translate(-50%,-50%);padding:8px 20px;border-radius:24px;background:#110c09c9;border:1px solid #f8d89e;color:#fff6df;z-index:6">播放短片</button>
+<button id="down" aria-label="继续阅读"><svg viewBox="0 0 26 16" fill="none"><path d="M1 2 13 14 25 2" stroke="currentColor" stroke-width="1.5"/></svg></button>
+</main>
+<dialog id="explain" aria-label="计算说明与风险"><h2>计算说明</h2>
+<p>按年复利计算，期末本息 = 本金 × (1 + 年收益率)<sup>年数</sup>。假设每年收益率相同，收益全部再投资，期间无追加或取款，未计税费和通胀。金额按元四舍五入。</p>
+<p>实际收益会波动，也可能亏损。比如 100 元先涨 20% 再跌 20%，最后只剩 96 元。以上示例仅用于理解复利，不代表未来收益。</p>
+<p>参考资料 · Investor.gov　<a href="https://www.investor.gov/introduction-investing/investing-basics/glossary/compound-interest" target="_blank" rel="noopener">复利原理</a><a href="https://www.investor.gov/introduction-investing/investing-basics/what-risk" target="_blank" rel="noopener">投资风险</a></p>
+<button id="close">关闭</button></dialog>
+<script>
+document.querySelectorAll('dialog').forEach(function(d){
+ if(!d.showModal){
+ d.showModal=function(){d.setAttribute('open','');d.style.boxShadow='0 0 0 180vmax #0009'}
+ d.close=function(){d.removeAttribute('open');if(d.onclose)d.onclose()}
+ }
+})
+
+const $=id=>document.getElementById(id)
+const money=n=>'¥'+Math.round(n).toLocaleString('en-US')
+const compound=(p,r,t)=>p*Math.pow(1+r/100,t)
+const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)')
+function rangeStyle(id,txt){
+ const el=$(id),f=(el.value-el.min)/(el.max-el.min)
+ el.style.setProperty('--at','calc('+(100*f)+'% + '+(12-24*f)+'px)')
+ el.setAttribute('aria-valuetext',txt)
+ $(id==='spanYears'?'spanValue':id+'Value').textContent=txt
+}
+function calculate(){
+ const q=+$('principal').value,r=+$('rate').value,t=+$('term').value
+ const stops=[1000,10000,50000,100000,500000]
+ const i=Math.min(3,Math.floor(q/25))
+ const p=Math.round((stops[i]+(stops[i+1]-stops[i])*(q/25-i))/100)*100
+ const end=compound(p,r,t),str=money(end)
+ rangeStyle('principal',money(p))
+ rangeStyle('rate',r+'%')
+ rangeStyle('term',t+' 年')
+ $('result').className='amount'+(str.length>=11?' longer':str.length>8?' long':'')
+ $('result').textContent=str
+ $('note').textContent=r===0?'收益率为零，本金保持不变。':t+' 年累计'+(r<0?'亏损':'收益')+'约 '+money(Math.abs(end-p))
+}
+for(const id of ['principal','rate','term'])$(id).oninput=calculate
+$('reset').onclick=()=>{
+ for(const id of ['principal','rate','term'])$(id).value=$(id).defaultValue
+ calculate()
+ if(!reduceMotion.matches)$('result').animate([{opacity:.35},{opacity:1}],{duration:400})
+}
+calculate()
+const plot=$('plot')
+function draw(t){
+ const w=plot.clientWidth,h=plot.clientHeight,wide=w>430
+ const left=wide?65:53,right=w-13,base=h-29,top=21
+ const x=a=>left+(right-left)*a/30,y=a=>base-a*(base-top)/50000
+ const c=compound(10000,5,t),s=10000+t*500
+ let svg='<defs><linearGradient id="ink" x2="0" y2="1"><stop stop-color="#eaa847" stop-opacity=".83"/><stop offset="1" stop-color="#c67c27" stop-opacity="0"/></linearGradient></defs>'
+ function label(X,Y,txt,anchor='middle',fill='#c5c5cb',size=wide?14:11,bold=400){
+  svg+='<text x="'+X+'" y="'+Y+'" font-size="'+size+'" font-weight="'+bold+'" text-anchor="'+anchor+'" fill="'+fill+'">'+txt+'</text>'
+ }
+ function path(d,stroke,width=1,other=''){
+  svg+='<path d="'+d+'" stroke="'+stroke+'" stroke-width="'+width+'" '+other+'/>'
+ }
+ path('M'+left+' '+top+'V'+base+'H'+right,'#79797f',1,'fill="none"')
+ for(let a=1;a<=5;a++)label(left-7,y(10000*a)+4,money(10000*a),'end')
+ for(let a=0;a<=30;a+=5)label(x(a),base+20,a+(a===30?' 年':''))
+ let d=''
+ for(let j=0;j<=Math.ceil(t);j++){
+  const u=Math.min(t,j)
+  d+=(j?' L':'M')+x(u)+' '+y(compound(10000,5,u))
+ }
+ svg+='<g class="traces">'
+ path(d+' V'+base+' H'+left+' Z','none',0,'fill="url(#ink)"')
+ path(d,'#ffdc91',2,'fill="none" style="filter:drop-shadow(0 0 4px #faac40)"')
+ path('M'+left+' '+y(10000)+' L'+x(t)+' '+y(s),'#d1d1d6',1.8,'fill="none" stroke-dasharray="7 6"')
+ function dot(X,Y,fill,stroke,r){svg+='<circle cx="'+X+'" cy="'+Y+'" r="'+r+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="1.5"/>'}
+ dot(left,y(10000),'white','white',2)
+ svg+='</g><g class="endpoints">'
+ dot(x(t),y(s),'#ccc','#ccc',3)
+ dot(x(t),y(c),'#f5f5f7','#ffd791',4.6)
+ const pos=Math.min(right-23,Math.max(left+29,x(t)))
+ label(pos,y(c)-12,money(c),'middle','#ffe1a1',wide?17:14,600)
+ label(pos,y(s)+Math.min(24,h*.13),money(s),'middle','#f0f0f5',wide?16:13,500)
+ plot.innerHTML=svg+'</g>'
+}
+let raf
+function compare(){
+ cancelAnimationFrame(raf)
+ const t=+$('spanYears').value,c=compound(10000,5,t),s=10000+500*t
+ rangeStyle('spanYears',t+' 年')
+ $('yearsText').textContent=t
+ $('diff').textContent='+'+money(c-s)
+ plot.setAttribute('aria-label',t+' 年后，复利本息 '+money(c)+'，单利本息 '+money(s))
+ draw(t)
+}
+$('spanYears').oninput=()=>{manual=true;compare()}
+window.addEventListener('resize',compare)
+compare()
+
+const movie=$('movie'),forest=$('forest'),wideScreen=matchMedia('(min-aspect-ratio:4/5)')
+forest.src=$('tree').src
+const clamp=v=>Math.max(0,Math.min(1,v))
+function fade(a,b,n){const x=clamp((n-a)/(b-a));return x*x*(3-2*x)}
+function opacity(el,a){el.style.opacity=a.toFixed(4)}
+function scene(id,alpha,active){
+ const el=$(id)
+ opacity(el,alpha)
+ el.inert=!active
+ el.style.pointerEvents=active?'auto':'none'
+}
+const lines=[[.7,4.03,'所有伟大的结果，'],[4.03,6.63,'都始于一个微小的开始。'],[6.63,7.65,'时间，'],[7.65,9.66,'是你最强大的伙伴。']]
+let manual=false,muted=true,done=reduceMotion.matches,blocked=false,waiting=false
+let progress=0,job=0,frame=0,prev=0
+const state={title:0,chart:0,calc:0,cut:0}
+// Each section has a reading rhythm of its own. Scroll selects a passage.
+// Timings are seconds from entry, independent of the speed of the gesture.
+const score=[
+ [],
+ [
+  ['h2 .question',.22,1.04,5],['h2 .answer',.72,1.04,5],
+  ['.lead',1.36,1.05,2],
+  ['.math p:first-child',2.27,.89,2],['.math p:first-child strong',2.65,.72,4],
+  ['.math p+p',3.17,.9,2],['.math p+p strong',3.56,.77,4],
+  ['.shine',4.02,.78,1],['.takeaway .first',4.19,.9,2],['.takeaway .last',4.8,.95,2]
+ ],
+ [
+  ['h2',.22,1.05,5],['.lead',1.04,.94,2],
+  ['#plot',1.58,.88,0],['figcaption',1.95,.76,1],
+  ['#diff',3.16,1.16,5],['.control',3.85,.82,2],['.insight',4.45,1,2]
+ ],
+ [
+  ['h2',.22,.95,4],['.lead',.72,.78,2],['#result',1.07,.94,5],['#note',1.38,.7,1],
+  ['.control:nth-child(1)',1.57,.81,2],['.control:nth-child(2)',1.84,.81,2],
+  ['.control:nth-child(3)',2.11,.81,2],['.actions',2.4,.75,1],['.warning',2.55,.8,1]
+ ]
+]
+const passages=[null,$('why'),$('time'),$('calc')]
+const timed=score.map((list,i)=>list.map(([selector,start,len,soft])=>{
+ const el=passages[i].querySelector(selector)
+ return {el,start,len,soft,action:el.matches('.control,.actions'),value:-1}
+}))
+let active=0,since=0,leaving=0,fromOpacity=0,lastScene=0,shortEntry=false
+let direct=0
+const visited=new Set()
+function narrative(s,now){
+ const next=direct|| (s<.77?0:s<1.77?1:s<3.02?2:3)
+ const instant=reduceMotion.matches
+ if(next!==active){
+  if(leaving)scene(passages[leaving].id,0,false)
+  leaving=active
+  fromOpacity=leaving?Number(passages[leaving].style.opacity):0
+  lastScene=active
+  active=next
+  since=now
+  shortEntry=direct===3||visited.has(active)
+  if(active)timed[active].forEach(item=>{item.value=-1})
+ }
+ const elapsed=instant?12:Math.max(0,(now-since)/1000)
+ const age=elapsed*(shortEntry?2.22:1)
+ if(leaving){
+  const out=1-fade(0,.62,elapsed)
+  scene(passages[leaving].id,out*fromOpacity,false)
+  if(!out)leaving=0
+ }
+ if(active){
+  const inside=fade(.12,.64,elapsed)
+  scene(passages[active].id,inside,inside>.6)
+  for(const part of timed[active]){
+   const {el,start,len,soft,action}=part
+   const a=fade(start,start+len,age)
+   if(a===part.value)continue
+   part.value=a
+   opacity(el,a)
+   el.style.filter=a>0&&a<1&&soft?'blur('+((1-a)*soft).toFixed(2)+'px)':'none'
+   if(action)el.inert=a<.43
+   if(el.matches('.shine'))el.style.transform='scaleX('+(.16+.84*a)+')'
+  }
+  if(active===2){
+   const ink=manual?1:fade(1.89,3.97,age)
+   const group=plot.querySelector('.traces')
+   if(group)group.style.clipPath=ink===1?'none':'inset(-8% '+(100-ink*100)+'% -8% 0)'
+   const labels=plot.querySelector('.endpoints')
+   if(labels)opacity(labels,manual?1:fade(3.65,4.4,age))
+  }
+  if(age>=[0,5.75,5.45,3.35][active])visited.add(active)
+ }
+ const header=active?1-fade(0,.59,elapsed):lastScene?fade(.18,.94,elapsed):1
+ const ongoing=elapsed<1||(active&&age<[0,5.85,5.55,3.45][active])
+ return {ongoing,header,elapsed,age}
+}
+
+const distance=()=>Math.max(1,document.documentElement.scrollHeight-innerHeight)
+const target=()=>clamp(scrollY/distance())*3.7
+function play(){
+ if(waiting||done||!movie.paused||document.hidden)return
+ waiting=true
+ Promise.resolve(movie.play()).then(()=>{blocked=false},()=>{blocked=true}).then(()=>{waiting=false;queue()})
+}
+function audioUI(){
+ $('sound').setAttribute('aria-label',muted?'开启原声':'静音')
+ $('wave').setAttribute('d',muted?'m17 10 5 5m0-5-5 5':'M16 9q3 3 0 6M19 6q6 6 0 12')
+ movie.muted=muted
+}
+function render(now){
+ frame=0
+ const p=target(),dt=Math.min(64,now-prev||16)
+ prev=now
+ const ease=reduceMotion.matches?1:1-Math.exp(-dt/83)
+ progress+=(p-progress)*ease
+ if(Math.abs(p-progress)<.001)progress=p
+ const s=progress,t=movie.currentTime,wide=wideScreen.matches
+ const ended=done||blocked||movie.ended
+ if(s>.46||document.hidden){if(!movie.paused)movie.pause()}
+ else if(s<.38&&!ended)play()
+ if(!muted){try{movie.volume=1-fade(.015,.38,s)}catch(e){}}
+ const filmEnd=Math.max(ended?1:0,fade(.025,.48,s))
+ const lift=Math.max(filmEnd,fade(9.27,10.02,t))
+ const reveal=(key,to)=>{
+   const n=state[key]+(to-state[key])*(reduceMotion.matches?1:1-Math.exp(-dt/185))
+   return state[key]=Math.abs(n-to)<.001?to:n
+ }
+ const {ongoing,header,age}=narrative(s,now)
+ const chart=reveal('chart',active>=2?1:0),calc=reveal('calc',active===3?1:0)
+ const title=reveal('title',wide?1:lift)
+ const cut=reveal('cut',active?1:fade(.52,1.14,s))
+ const liftImage=wide?0:Math.max(fade(7.9,10,t),fade(.025,.5,s),ended?1:0)
+ $('stage').style.setProperty('--rise',(liftImage*17).toFixed(2)+'%')
+ $('stage').style.setProperty('--feather',(liftImage*24).toFixed(2)+'%')
+ opacity($('film'),(1-filmEnd)*(1-cut))
+ opacity($('tree'),filmEnd*(1-cut))
+ opacity(forest,cut*(.47-.29*fade(.93,1.5,s)-.13*chart+.06*calc))
+ opacity($('shade'),1-.65*cut)
+ opacity($('heading'),title*header)
+ $('tapPlay').hidden=!(blocked&&s<.48&&!movie.error)
+ opacity($('meter'),(1-lift)*(1-cut))
+ $('bar').style.width=clamp(t/10.04)*100+'%'
+ let line=lines.find(([a,b])=>t>=a&&t<b)
+ if(line&&$('caption').textContent!==line[2])$('caption').textContent=line[2]
+ opacity($('caption'),line?fade(line[0],line[0]+.34,t)*(1-fade(line[1]-.34,line[1],t))*(1-filmEnd):0)
+ const jumpLabel=active===3?'回到开头':'算一算'
+ if($('jump').textContent!==jumpLabel)$('jump').textContent=jumpLabel
+ $('replay').hidden=!(ended&&s<.5)
+ $('sound').hidden=s>.5||(ended&&!muted)
+ $('down').hidden=active===3
+ opacity($('down'),active ? .14+.86*fade(3.75,5.35,age) : 1)
+ if(progress!==p||ongoing||[state.cut,chart,calc,title].some(v=>v>0&&v<1)||(!movie.paused&&!document.hidden))queue()
+}
+function queue(){if(!frame)frame=requestAnimationFrame(render)}
+function go(n,skip=false){
+ direct=skip?3:0
+ cancelAnimationFrame(job)
+ const start=scrollY,end=n/3.7*distance(),begin=performance.now()
+ if(reduceMotion.matches){scrollTo(0,end);queue();return}
+ const duration=500+Math.min(Math.abs(n-progress)*180,440)
+ function travel(t){
+  const f=clamp((t-begin)/duration)
+  scrollTo(0,start+(end-start)*fade(0,1,f))
+  if(f<1)job=requestAnimationFrame(travel)
+  else direct=0
+ }
+ job=requestAnimationFrame(travel)
+}
+function restart(){
+ done=false;blocked=false;if(movie.error)movie.load();try{movie.currentTime=0}catch(e){}manual=false;visited.clear();$('spanYears').value=30;compare()
+ go(0);if(progress<.46)play();queue()
+}
+$('tapPlay').onclick=()=>{blocked=false;waiting=false;movie.muted=muted;play();queue()}
+ setTimeout(()=>{if(!done&&progress<.38&&movie.currentTime<.02){blocked=true;waiting=false;queue()}},3600)
+ movie.onended=()=>{done=true;queue()}
+movie.onerror=()=>{blocked=true;waiting=false;queue()}
+movie.onplaying=()=>{blocked=false;queue()};movie.ontimeupdate=movie.onloadeddata=queue
+$('brand').onclick=$('return').onclick=$('replay').onclick=restart
+$('sound').onclick=()=>{
+ muted=!muted;audioUI()
+ if(done||blocked){muted=false;audioUI();restart()}else play()
+}
+$('jump').onclick=()=>active===3?restart():go(3.7,true)
+$('down').onclick=()=>go(progress<.78?1.34:progress<1.77?2.78:3.7)
+$('details').onclick=()=>$('explain').showModal()
+$('close').onclick=()=>$('explain').close()
+$('explain').onclick=e=>{if(e.target===$('explain')&&e.clientX<e.target.getBoundingClientRect().left)$('explain').close()}
+for(const key of ['wheel','touchstart','pointerdown','keydown'])addEventListener(key,()=>{cancelAnimationFrame(job);direct=0},{passive:true})
+addEventListener('scroll',queue,{passive:true})
+addEventListener('resize',queue)
+document.addEventListener('visibilitychange',()=>{if(document.hidden)movie.pause();else queue()})
+passages.slice(1).forEach(el=>el.inert=true);audioUI();queue()
+</script></body></html>
